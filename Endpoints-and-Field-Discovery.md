@@ -22,26 +22,6 @@ Endpoints define which API resources a connector fetches. Each endpoint maps to 
 | Pagination | No | -- | JSON configuration for paginated APIs |
 | Enabled | Yes | true | Whether this endpoint participates in syncs |
 
-## Data Root
-
-The data root tells the system where to find the array of records in the API response. Many APIs wrap their results inside a container object. For example, given this response:
-
-```json
-{
-  "status": "ok",
-  "data": {
-    "items": [
-      {"id": 1, "name": "host-1"},
-      {"id": 2, "name": "host-2"}
-    ]
-  }
-}
-```
-
-Set the data root to `data.items` to point the system at the record array.
-
-**Auto-detection:** When field discovery runs, it automatically detects the data root if the response is a single-key wrapper containing an array (e.g., `{"results": [...]}`). The auto-detected value appears in the field discovery results and can be overridden manually.
-
 ## Template Variables
 
 Endpoint paths support `{{variable}}` template syntax for chained endpoints. When an endpoint is a child in a canvas tree, template variables are resolved from fields in the parent endpoint's records.
