@@ -11,7 +11,7 @@ This guide walks you from a fresh clone to your first login in about five minute
 ## Clone the Repository
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/ianglennon/QualysGenericAssetConnector
 cd QualysGenericAssetConnector
 ```
 
