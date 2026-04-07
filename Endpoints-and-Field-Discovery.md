@@ -19,10 +19,8 @@ Endpoints define which API resources a connector fetches. Each endpoint maps to 
 |-------|----------|---------|-------------|
 | Name | Yes | -- | Display name for the endpoint |
 | Path | Yes | -- | Relative URL path, appended to connector base URL. Supports `{{variable}}` template syntax for chained endpoints. |
-| Data Root | No | Auto-detected | Dot-notation path to the array of records in the API response (e.g., `data.results`) |
 | Pagination | No | -- | JSON configuration for paginated APIs |
 | Enabled | Yes | true | Whether this endpoint participates in syncs |
-| Display Order | No | 0 | Controls ordering in the UI and execution sequence |
 
 ## Data Root
 
